@@ -1,0 +1,127 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&display=swap');
+
+:root {
+    --pink: #f3dce3;
+    --rose: #b87589;
+    --dark-rose: #81485d;
+    --ivory: #fffaf5;
+    --gold: #c5a078;
+    --text: #593d49;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, #fff7f3, transparent 65%),
+        linear-gradient(135deg, #f7e8eb, #fffaf5, #efd5df);
+    color: var(--text);
+    font-family: 'Lora', serif;
+}
+
+header {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before,
+header::after {
+    content: "✧";
+    position: absolute;
+    color: var(--gold);
+    font-size: 38px;
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+header::before {
+    top: 18%;
+    left: 15%;
+}
+
+header::after {
+    bottom: 20%;
+    right: 15%;
+    animation-delay: 1.5s;
+}
+
+.small-title {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: var(--dark-rose);
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 9vw, 105px);
+    line-height: 1.25;
+    font-weight: 400;
+    color: var(--dark-rose);
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(21px, 3vw, 29px);
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.dedication {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    color: var(--rose);
+    margin-bottom: 35px;
+}
+
+.enter-btn {
+    text-decoration: none;
+    padding: 14px 35px;
+    background: var(--rose);
+    color: white;
+    border: 1px solid var(--gold);
+    border-radius: 40px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    transition: .3s ease;
+    box-shadow: 0 8px 25px #b8758933;
+}
+
+.enter-btn:hover {
+    background: var(--dark-rose);
+    transform: translateY(-4px);
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--dark-rose);
+    font-style: italic;
+    font-size: 19px;
+}
+
+@keyframes sparkle {
+    0%, 100% { opacity: .35; transform: scale(.8); }
+    50% { opacity: 1; transform: scale(1.25); }
+}
+
+@media(max-width:600px) {
+    header::before { left: 7%; }
+    header::after { right: 7%; }
+    .small-title { letter-spacing: 3px; }
+}

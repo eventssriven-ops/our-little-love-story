@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Our Little Memories | Madhu & Chandamama</title>
 <link rel="stylesheet" href="style.css">
+
 <style>
 .memory-page {
     max-width: 900px;
@@ -60,6 +61,30 @@
     line-height: 1.9;
     font-size: 15px;
 }
+.memory-photo {
+    width: 100%;
+    max-width: 480px;
+    display: block;
+    margin: 20px auto 5px;
+    padding: 9px;
+    background: white;
+    border: 1px solid #d8b4bd;
+    border-radius: 8px;
+    box-shadow: 0 8px 22px #9b607025;
+    box-sizing: border-box;
+    cursor: zoom-in;
+    transition: transform .3s ease;
+}
+.memory-photo:hover {
+    transform: scale(1.02);
+}
+.photo-caption {
+    text-align: center;
+    color: #a66c7e;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+}
 .page-links {
     display: flex;
     justify-content: center;
@@ -81,8 +106,8 @@
 }
 </style>
 </head>
-<body>
 
+<body>
 <main class="memory-page">
 
 <div class="memory-heading">
@@ -101,6 +126,9 @@
         She made prawns curry, and the kitchen
         became another little place filled with memories.
         </p>
+        <img class="memory-photo" src="images/cooking-date.jpg"
+             alt="Our cooking date" onclick="window.open(this.src,'_blank')">
+        <div class="photo-caption">A little taste of togetherness ♡</div>
     </div>
 </article>
 
@@ -115,6 +143,9 @@
         if he was comfortable. Sometimes a few
         minutes are enough to stay in the heart.
         </p>
+        <img class="memory-photo" src="images/long-drive.jpg"
+             alt="Our long drive memory" onclick="window.open(this.src,'_blank')">
+        <div class="photo-caption">A moment I wish could last longer ♡</div>
     </div>
 </article>
 
@@ -128,6 +159,9 @@
         handbag and perfume. Thoughtful surprises
         that made her birthday feel extra special.
         </p>
+        <img class="memory-photo" src="images/birthday.jpg"
+             alt="Birthday celebration" onclick="window.open(this.src,'_blank')">
+        <div class="photo-caption">A birthday wrapped in beautiful memories ♡</div>
     </div>
 </article>
 
@@ -141,6 +175,9 @@
         the day together. Another beautiful memory
         quietly became part of their story.
         </p>
+        <img class="memory-photo" src="images/diwali.jpg"
+             alt="Our Diwali memory" onclick="window.open(this.src,'_blank')">
+        <div class="photo-caption">A little light, a lot of happiness ♡</div>
     </div>
 </article>
 
@@ -164,8 +201,6 @@
 </div>
 
 </main>
-
 <footer>Every little moment has a place in my heart. ♡</footer>
-
 </body>
 </html>
